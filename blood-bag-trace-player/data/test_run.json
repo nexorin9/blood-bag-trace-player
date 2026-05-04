@@ -1,0 +1,1003 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-05T03:02:08.221968",
+    "seed": null,
+    "counts": {
+      "donors": 6,
+      "bags": 3,
+      "patients": 5,
+      "cross_matches": 3,
+      "transfusion_events": 3,
+      "storage_units": 3,
+      "storage_logs": 147
+    }
+  },
+  "donors": [
+    {
+      "donor_id": "DONOR-88671943",
+      "name": "方玲",
+      "abo": "AB",
+      "rh": "+",
+      "collected_at": "2025-07-19T03:02:08.221968",
+      "blood_type_code": "AB+"
+    },
+    {
+      "donor_id": "DONOR-61938964",
+      "name": "潘怡",
+      "abo": "AB",
+      "rh": "+",
+      "collected_at": "2025-08-14T03:02:08.221968",
+      "blood_type_code": "AB+"
+    },
+    {
+      "donor_id": "DONOR-78704483",
+      "name": "谢刚",
+      "abo": "B",
+      "rh": "+",
+      "collected_at": "2025-12-24T03:02:08.221968",
+      "blood_type_code": "B+"
+    },
+    {
+      "donor_id": "DONOR-70496744",
+      "name": "高倩",
+      "abo": "A",
+      "rh": "+",
+      "collected_at": "2025-07-23T03:02:08.221968",
+      "blood_type_code": "A+"
+    },
+    {
+      "donor_id": "DONOR-81976803",
+      "name": "江兰",
+      "abo": "A",
+      "rh": "+",
+      "collected_at": "2025-05-09T03:02:08.221968",
+      "blood_type_code": "A+"
+    },
+    {
+      "donor_id": "DONOR-35564336",
+      "name": "于杰",
+      "abo": "B",
+      "rh": "+",
+      "collected_at": "2025-08-17T03:02:08.221968",
+      "blood_type_code": "B+"
+    }
+  ],
+  "bags": [
+    {
+      "bag_id": "BAG-37380229",
+      "donor_id": "DONOR-88671943",
+      "abo": "AB",
+      "rh": "+",
+      "collected_at": "2026-03-31T03:02:08.221968",
+      "expires_at": "2026-05-12T03:02:08.221968",
+      "storage_unit": "F-674",
+      "status": "processed"
+    },
+    {
+      "bag_id": "BAG-54631886",
+      "donor_id": "DONOR-61938964",
+      "abo": "AB",
+      "rh": "+",
+      "collected_at": "2026-04-03T03:02:08.221968",
+      "expires_at": "2026-05-15T03:02:08.221968",
+      "storage_unit": "R-595",
+      "status": "processed"
+    },
+    {
+      "bag_id": "BAG-15641676",
+      "donor_id": "DONOR-78704483",
+      "abo": "B",
+      "rh": "+",
+      "collected_at": "2026-03-31T03:02:08.221968",
+      "expires_at": "2026-05-12T03:02:08.221968",
+      "storage_unit": "F-432",
+      "status": "stored"
+    }
+  ],
+  "patients": [
+    {
+      "patient_id": "PAT-37103534",
+      "name": "郭琪",
+      "bed_no": "20-40-2",
+      "dept": "神经内科",
+      "abo": "AB",
+      "rh": "+"
+    },
+    {
+      "patient_id": "PAT-63224263",
+      "name": "方玲",
+      "bed_no": "11-29-1",
+      "dept": "ICU",
+      "abo": "B",
+      "rh": "+"
+    },
+    {
+      "patient_id": "PAT-67384299",
+      "name": "谢建华",
+      "bed_no": "05-32-2",
+      "dept": "呼吸科",
+      "abo": "O",
+      "rh": "+"
+    },
+    {
+      "patient_id": "PAT-41530171",
+      "name": "李超",
+      "bed_no": "15-25-1",
+      "dept": "肿瘤科",
+      "abo": "A",
+      "rh": "+"
+    },
+    {
+      "patient_id": "PAT-58528982",
+      "name": "任敏冬梅",
+      "bed_no": "04-20-5",
+      "dept": "神经内科",
+      "abo": "A",
+      "rh": "+"
+    }
+  ],
+  "cross_matches": [
+    {
+      "result_id": "CM-39831536",
+      "bag_id": "BAG-37380229",
+      "patient_id": "PAT-37103534",
+      "cross_match_at": "2026-04-25T03:02:08.221968",
+      "method": "抗人球蛋白交叉配血",
+      "status": "compatible",
+      "operator": "黄伟",
+      "notes": ""
+    },
+    {
+      "result_id": "CM-15672358",
+      "bag_id": "BAG-54631886",
+      "patient_id": "PAT-63224263",
+      "cross_match_at": "2026-04-29T03:02:08.221968",
+      "method": "盐水交叉配血",
+      "status": "compatible",
+      "operator": "周强",
+      "notes": ""
+    },
+    {
+      "result_id": "CM-24881549",
+      "bag_id": "BAG-15641676",
+      "patient_id": "PAT-67384299",
+      "cross_match_at": "2026-05-02T03:02:08.221968",
+      "method": "微柱凝胶交叉配血",
+      "status": "compatible",
+      "operator": "潘琪",
+      "notes": ""
+    }
+  ],
+  "transfusion_events": [
+    {
+      "event_id": "EVENT-69919610",
+      "bag_id": "BAG-37380229",
+      "patient_id": "PAT-37103534",
+      "start_time": "2026-05-02T03:02:08.221968",
+      "end_time": "2026-05-02T05:43:08.221968",
+      "flow_rate": 46,
+      "reaction_record": "",
+      "nurse_id": "徐秀珍红"
+    },
+    {
+      "event_id": "EVENT-87324032",
+      "bag_id": "BAG-54631886",
+      "patient_id": "PAT-63224263",
+      "start_time": "2026-04-07T03:02:08.221968",
+      "end_time": "2026-04-07T05:16:08.221968",
+      "flow_rate": 21,
+      "reaction_record": "",
+      "nurse_id": "周淑英"
+    },
+    {
+      "event_id": "EVENT-46934698",
+      "bag_id": "BAG-15641676",
+      "patient_id": "PAT-67384299",
+      "start_time": "2026-04-20T03:02:08.221968",
+      "end_time": "2026-04-20T05:44:08.221968",
+      "flow_rate": 31,
+      "reaction_record": "",
+      "nurse_id": "胡燕"
+    }
+  ],
+  "storage_units": [
+    {
+      "unit_id": "F-674",
+      "temperature": 2.0,
+      "in_time": "2026-04-03T03:02:08.221968",
+      "out_time": null,
+      "bag_id": "BAG-37380229"
+    },
+    {
+      "unit_id": "R-595",
+      "temperature": 2.0,
+      "in_time": "2026-04-05T03:02:08.221968",
+      "out_time": null,
+      "bag_id": "BAG-54631886"
+    },
+    {
+      "unit_id": "F-432",
+      "temperature": 2.0,
+      "in_time": "2026-04-01T03:02:08.221968",
+      "out_time": null,
+      "bag_id": "BAG-15641676"
+    }
+  ],
+  "storage_logs": [
+    {
+      "timestamp": "2026-04-03T03:02:08.221968",
+      "temperature": 5.4,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T03:32:08.221968",
+      "temperature": 4.9,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T04:02:08.221968",
+      "temperature": 4.4,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T04:32:08.221968",
+      "temperature": 5.9,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T05:02:08.221968",
+      "temperature": 4.4,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T05:32:08.221968",
+      "temperature": 3.6,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T06:02:08.221968",
+      "temperature": 3.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T06:32:08.221968",
+      "temperature": 3.0,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T07:02:08.221968",
+      "temperature": 4.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T07:32:08.221968",
+      "temperature": 2.3,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T08:02:08.221968",
+      "temperature": 5.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T08:32:08.221968",
+      "temperature": 5.4,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T09:02:08.221968",
+      "temperature": 2.8,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T09:32:08.221968",
+      "temperature": 3.3,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T10:02:08.221968",
+      "temperature": 4.8,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T10:32:08.221968",
+      "temperature": 5.4,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T11:02:08.221968",
+      "temperature": 4.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T11:32:08.221968",
+      "temperature": 3.5,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T12:02:08.221968",
+      "temperature": 4.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T12:32:08.221968",
+      "temperature": 3.6,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T13:02:08.221968",
+      "temperature": 2.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T13:32:08.221968",
+      "temperature": 3.7,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T14:02:08.221968",
+      "temperature": 3.2,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T14:32:08.221968",
+      "temperature": 3.5,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T15:02:08.221968",
+      "temperature": 5.6,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T15:32:08.221968",
+      "temperature": 4.0,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T16:02:08.221968",
+      "temperature": 3.6,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T16:32:08.221968",
+      "temperature": 3.4,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T17:02:08.221968",
+      "temperature": 5.9,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T17:32:08.221968",
+      "temperature": 4.6,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T18:02:08.221968",
+      "temperature": 5.9,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T18:32:08.221968",
+      "temperature": 3.2,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T19:02:08.221968",
+      "temperature": 2.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T19:32:08.221968",
+      "temperature": 5.4,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T20:02:08.221968",
+      "temperature": 2.3,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T20:32:08.221968",
+      "temperature": 5.6,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T21:02:08.221968",
+      "temperature": 4.7,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T21:32:08.221968",
+      "temperature": 4.0,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T22:02:08.221968",
+      "temperature": 4.9,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T22:32:08.221968",
+      "temperature": 2.3,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T23:02:08.221968",
+      "temperature": 2.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-03T23:32:08.221968",
+      "temperature": 4.7,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-04T00:02:08.221968",
+      "temperature": 4.3,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-04T00:32:08.221968",
+      "temperature": 2.9,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-04T01:02:08.221968",
+      "temperature": 2.8,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-04T01:32:08.221968",
+      "temperature": 2.8,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-04T02:02:08.221968",
+      "temperature": 4.0,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-04T02:32:08.221968",
+      "temperature": 3.0,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-04T03:02:08.221968",
+      "temperature": 4.1,
+      "unit_id": "F-674"
+    },
+    {
+      "timestamp": "2026-04-05T03:02:08.221968",
+      "temperature": 2.1,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T03:32:08.221968",
+      "temperature": 5.9,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T04:02:08.221968",
+      "temperature": 3.6,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T04:32:08.221968",
+      "temperature": 3.9,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T05:02:08.221968",
+      "temperature": 5.4,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T05:32:08.221968",
+      "temperature": 5.3,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T06:02:08.221968",
+      "temperature": 5.0,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T06:32:08.221968",
+      "temperature": 2.8,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T07:02:08.221968",
+      "temperature": 5.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T07:32:08.221968",
+      "temperature": 5.0,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T08:02:08.221968",
+      "temperature": 3.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T08:32:08.221968",
+      "temperature": 3.6,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T09:02:08.221968",
+      "temperature": 5.1,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T09:32:08.221968",
+      "temperature": 2.4,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T10:02:08.221968",
+      "temperature": 4.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T10:32:08.221968",
+      "temperature": 3.6,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T11:02:08.221968",
+      "temperature": 5.5,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T11:32:08.221968",
+      "temperature": 4.4,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T12:02:08.221968",
+      "temperature": 5.0,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T12:32:08.221968",
+      "temperature": 5.2,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T13:02:08.221968",
+      "temperature": 2.4,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T13:32:08.221968",
+      "temperature": 3.4,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T14:02:08.221968",
+      "temperature": 5.2,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T14:32:08.221968",
+      "temperature": 2.3,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T15:02:08.221968",
+      "temperature": 4.1,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T15:32:08.221968",
+      "temperature": 4.2,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T16:02:08.221968",
+      "temperature": 4.3,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T16:32:08.221968",
+      "temperature": 3.9,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T17:02:08.221968",
+      "temperature": 3.0,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T17:32:08.221968",
+      "temperature": 2.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T18:02:08.221968",
+      "temperature": 2.1,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T18:32:08.221968",
+      "temperature": 2.5,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T19:02:08.221968",
+      "temperature": 2.5,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T19:32:08.221968",
+      "temperature": 3.2,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T20:02:08.221968",
+      "temperature": 3.2,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T20:32:08.221968",
+      "temperature": 5.9,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T21:02:08.221968",
+      "temperature": 3.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T21:32:08.221968",
+      "temperature": 5.2,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T22:02:08.221968",
+      "temperature": 5.4,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T22:32:08.221968",
+      "temperature": 5.0,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T23:02:08.221968",
+      "temperature": 2.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-05T23:32:08.221968",
+      "temperature": 5.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-06T00:02:08.221968",
+      "temperature": 4.9,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-06T00:32:08.221968",
+      "temperature": 5.1,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-06T01:02:08.221968",
+      "temperature": 5.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-06T01:32:08.221968",
+      "temperature": 2.1,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-06T02:02:08.221968",
+      "temperature": 2.8,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-06T02:32:08.221968",
+      "temperature": 5.8,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-06T03:02:08.221968",
+      "temperature": 4.7,
+      "unit_id": "R-595"
+    },
+    {
+      "timestamp": "2026-04-01T03:02:08.221968",
+      "temperature": 5.2,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T03:32:08.221968",
+      "temperature": 5.9,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T04:02:08.221968",
+      "temperature": 2.3,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T04:32:08.221968",
+      "temperature": 4.9,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T05:02:08.221968",
+      "temperature": 3.0,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T05:32:08.221968",
+      "temperature": 4.7,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T06:02:08.221968",
+      "temperature": 5.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T06:32:08.221968",
+      "temperature": 5.7,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T07:02:08.221968",
+      "temperature": 5.4,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T07:32:08.221968",
+      "temperature": 3.6,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T08:02:08.221968",
+      "temperature": 4.4,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T08:32:08.221968",
+      "temperature": 2.9,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T09:02:08.221968",
+      "temperature": 5.4,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T09:32:08.221968",
+      "temperature": 3.7,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T10:02:08.221968",
+      "temperature": 3.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T10:32:08.221968",
+      "temperature": 2.2,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T11:02:08.221968",
+      "temperature": 4.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T11:32:08.221968",
+      "temperature": 4.3,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T12:02:08.221968",
+      "temperature": 2.0,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T12:32:08.221968",
+      "temperature": 3.8,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T13:02:08.221968",
+      "temperature": 3.0,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T13:32:08.221968",
+      "temperature": 5.6,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T14:02:08.221968",
+      "temperature": 5.3,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T14:32:08.221968",
+      "temperature": 5.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T15:02:08.221968",
+      "temperature": 3.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T15:32:08.221968",
+      "temperature": 4.4,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T16:02:08.221968",
+      "temperature": 2.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T16:32:08.221968",
+      "temperature": 2.5,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T17:02:08.221968",
+      "temperature": 5.3,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T17:32:08.221968",
+      "temperature": 4.7,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T18:02:08.221968",
+      "temperature": 4.7,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T18:32:08.221968",
+      "temperature": 3.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T19:02:08.221968",
+      "temperature": 2.4,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T19:32:08.221968",
+      "temperature": 3.6,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T20:02:08.221968",
+      "temperature": 5.3,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T20:32:08.221968",
+      "temperature": 2.8,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T21:02:08.221968",
+      "temperature": 3.6,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T21:32:08.221968",
+      "temperature": 5.5,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T22:02:08.221968",
+      "temperature": 2.5,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T22:32:08.221968",
+      "temperature": 4.1,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T23:02:08.221968",
+      "temperature": 3.5,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-01T23:32:08.221968",
+      "temperature": 5.4,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-02T00:02:08.221968",
+      "temperature": 3.5,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-02T00:32:08.221968",
+      "temperature": 3.5,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-02T01:02:08.221968",
+      "temperature": 5.5,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-02T01:32:08.221968",
+      "temperature": 4.9,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-02T02:02:08.221968",
+      "temperature": 5.0,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-02T02:32:08.221968",
+      "temperature": 4.4,
+      "unit_id": "F-432"
+    },
+    {
+      "timestamp": "2026-04-02T03:02:08.221968",
+      "temperature": 5.2,
+      "unit_id": "F-432"
+    }
+  ],
+  "anomalies": {
+    "temperature_exceed": [],
+    "expired": [
+      {
+        "bag_id": "BAG-37380229",
+        "expires_at": "2026-04-14T03:02:08.221968",
+        "out_time": "2026-04-14T23:02:08.221968"
+      }
+    ],
+    "blood_type_mismatch": [
+      {
+        "bag_id": "BAG-37380229",
+        "donor_abo": "AB",
+        "donor_rh": "+",
+        "patient_abo": "B",
+        "patient_rh": "-",
+        "patient_id": "PAT-37103534"
+      }
+    ],
+    "crossmatch_incomplete": [
+      {
+        "cross_match_id": "CM-85935568",
+        "bag_id": "BAG-15641676",
+        "patient_id": "PAT-67384299",
+        "status": "incomplete",
+        "performed_at": "2026-05-03T03:02:08.221968",
+        "technician": "郭红",
+        "notes": "配血未完成，原因待查"
+      }
+    ],
+    "reaction_delay": [
+      {
+        "event_id": "EVENT-87324032",
+        "bag_id": "BAG-54631886",
+        "patient_id": "PAT-63224263",
+        "transfusion_end_time": "2026-04-07T05:16:08.221968",
+        "reaction_record_time": "2026-04-07T06:01:08.221968"
+      }
+    ]
+  }
+}
